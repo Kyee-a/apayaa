@@ -1,0 +1,13 @@
+{
+  "name": "kamuselalu-proposal",
+  "version": "1.0.0",
+  "description": "buat kamu yang imut Proposal Website",
+  "main": "index.html",
+  "scripts": {
+    "start": "serve .",
+    "dev": "serve ."
+  },
+  "dependencies": {
+    "serve": "^14.2.1"
+  }
+}
